@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alert_attention</key>
+	<string>Внимание</string>
+	<key>app_name</key>
+	<string>av.by</string>
+	<key>auth_email</key>
+	<string>Email</string>
+	<key>auth_google</key>
+	<string>Войти через Google</string>
+	<key>auth_login</key>
+	<string>Войти</string>
+	<key>auth_name</key>
+	<string>Имя</string>
+	<key>auth_password</key>
+	<string>Пароль</string>
+	<key>auth_register</key>
+	<string>Зарегистрироваться</string>
+	<key>auth_subtitle</key>
+	<string>Лучший сервис по продаже авто</string>
+	<key>auth_welcome!</key>
+	<string>Добро пожаловать!</string>
+	<key>button_close</key>
+	<string>Закрыть</string>
+	<key>button_ok</key>
+	<string>OK</string>
+	<key>converter_price_title</key>
+	<string>Цена в объявлении</string>
+	<key>currency_converter_title</key>
+	<string>Конвертер валют</string>
+	<key>detail_price</key>
+	<string>Цена в $</string>
+	<key>favorites_empty</key>
+	<string>У вас пока нет избранных объявлений</string>
+	<key>feed_all</key>
+	<string>Все</string>
+	<key>feed_cars</key>
+	<string>Автомобили </string>
+	<key>feed_motorcycles</key>
+	<string>Мототехника</string>
+	<key>feed_parts</key>
+	<string>Запчасти</string>
+	<key>feed_title</key>
+	<string>Объявление о продаже авто</string>
+	<key>filter_any</key>
+	<string>Любая</string>
+	<key>filter_brand</key>
+	<string>Марка</string>
+	<key>filter_category</key>
+	<string>Категория</string>
+	<key>filter_from</key>
+	<string>От</string>
+	<key>filter_reset</key>
+	<string>Сбросить</string>
+	<key>filter_show_results</key>
+	<string>Показать объявления</string>
+	<key>filter_title</key>
+	<string>Параметры</string>
+	<key>filter_to</key>
+	<string>До</string>
+	<key>filter_year</key>
+	<string>Год выпуска</string>
+	<key>loading</key>
+	<string>Загрузка…</string>
+	<key>post_ad_brand</key>
+	<string>Марка</string>
+	<key>post_ad_brand_placeholder</key>
+	<string>Выберите марку</string>
+	<key>post_ad_category</key>
+	<string>Категория</string>
+	<key>post_ad_category_placeholder</key>
+	<string>Выберите категорию</string>
+	<key>post_ad_city</key>
+	<string>Город</string>
+	<key>post_ad_city_placeholder</key>
+	<string>Выберите город</string>
+	<key>post_ad_description</key>
+	<string>Описание</string>
+	<key>post_ad_image_url</key>
+	<string>Ссылка на картинку (URL)</string>
+	<key>post_ad_new</key>
+	<string>Новое объявление</string>
+	<key>post_ad_price</key>
+	<string>Цена ($)</string>
+	<key>post_ad_submit</key>
+	<string>Подать объявление </string>
+	<key>post_ad_title_placeholder</key>
+	<string>Название (например, BMW 7 серия)</string>
+	<key>post_ad_year_placeholder</key>
+	<string>Год выпуска(например, 2015)</string>
+	<key>profile_ads_empty</key>
+	<string>У вас пока нет объявлений</string>
+	<key>profile_logout</key>
+	<string>Выйти из аккаунта</string>
+	<key>profile_my_ads</key>
+	<string>Мои объявления</string>
+	<key>search_empty</key>
+	<string>Ничего не найдено</string>
+	<key>search_placeholder</key>
+	<string>Марка, модель…</string>
+	<key>tab_favorites</key>
+	<string>Избранные</string>
+	<key>tab_posts</key>
+	<string>Объявления</string>
+	<key>tab_profile</key>
+	<string>Профиль</string>
+	<key>tab_search</key>
+	<string>Поиск</string>
+</dict>
+</plist>
