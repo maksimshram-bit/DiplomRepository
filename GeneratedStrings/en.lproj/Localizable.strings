@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alert_attention</key>
+	<string>Attention</string>
+	<key>app_name</key>
+	<string>av.by</string>
+	<key>auth_email</key>
+	<string>Email</string>
+	<key>auth_google</key>
+	<string>Sign in with Google</string>
+	<key>auth_login</key>
+	<string>Log in</string>
+	<key>auth_name</key>
+	<string>Name</string>
+	<key>auth_password</key>
+	<string>Password</string>
+	<key>auth_register</key>
+	<string>Register</string>
+	<key>auth_subtitle</key>
+	<string>The best service for selling cars</string>
+	<key>auth_welcome!</key>
+	<string>Welcome!</string>
+	<key>button_close</key>
+	<string>Close</string>
+	<key>button_ok</key>
+	<string>OK</string>
+	<key>converter_price_title</key>
+	<string>Price in the ad</string>
+	<key>currency_converter_title</key>
+	<string>Currency Converter</string>
+	<key>detail_price</key>
+	<string>Price in $</string>
+	<key>favorites_empty</key>
+	<string>You have no favorites ads yet</string>
+	<key>feed_all</key>
+	<string>All</string>
+	<key>feed_cars</key>
+	<string>Cars</string>
+	<key>feed_motorcycles</key>
+	<string>Motorcycles</string>
+	<key>feed_parts</key>
+	<string>Parts</string>
+	<key>feed_title</key>
+	<string>Auto for sale</string>
+	<key>feed_trucks</key>
+	<string>Trucks</string>
+	<key>filter_any</key>
+	<string>Any</string>
+	<key>filter_brand</key>
+	<string>Brand</string>
+	<key>filter_category</key>
+	<string>Category</string>
+	<key>filter_from</key>
+	<string>From</string>
+	<key>filter_reset</key>
+	<string>Reset</string>
+	<key>filter_show_results</key>
+	<string>Show ads</string>
+	<key>filter_title</key>
+	<string>Parameters</string>
+	<key>filter_to</key>
+	<string>To</string>
+	<key>filter_year</key>
+	<string>Year</string>
+	<key>loading</key>
+	<string>Loading…</string>
+	<key>post_ad_brand</key>
+	<string>Brand</string>
+	<key>post_ad_brand_placeholder</key>
+	<string>Select brand</string>
+	<key>post_ad_category</key>
+	<string>Category</string>
+	<key>post_ad_category_placeholder</key>
+	<string>Select category</string>
+	<key>post_ad_city</key>
+	<string>City</string>
+	<key>post_ad_city_placeholder</key>
+	<string>Select city</string>
+	<key>post_ad_description</key>
+	<string>Description</string>
+	<key>post_ad_image_url</key>
+	<string>Image URL</string>
+	<key>post_ad_new</key>
+	<string>New ad</string>
+	<key>post_ad_price</key>
+	<string>Price ($)</string>
+	<key>post_ad_submit</key>
+	<string>Post an ad…</string>
+	<key>post_ad_title_placeholder</key>
+	<string>Title (e.g., BMW 7 series)</string>
+	<key>post_ad_year_placeholder</key>
+	<string>Year (e.g., 2015)</string>
+	<key>profile_ads_empty</key>
+	<string>You have no ads yet</string>
+	<key>profile_logout</key>
+	<string>Log out</string>
+	<key>profile_my_ads</key>
+	<string>My ads</string>
+	<key>search_empty</key>
+	<string>Nothing found</string>
+	<key>search_placeholder</key>
+	<string>Brand, model…</string>
+	<key>tab_favorites</key>
+	<string>Favorites</string>
+	<key>tab_posts</key>
+	<string>Posts</string>
+	<key>tab_profile</key>
+	<string>Profile</string>
+	<key>tab_search</key>
+	<string>Search</string>
+</dict>
+</plist>
